@@ -19,6 +19,8 @@ makeCacheMatrix <- function(x = matrix()) {
               getinv <- function() m 
               list(set = set, get = get, setinv = setinv, getinv = getinv)
 }
+## inv represents the calculated inverse matrix.
+## m stores that inverse in the cache.
 
 ## Creates the matrix inverse or retrieves it from the cache if already calculated.
 
