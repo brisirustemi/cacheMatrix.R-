@@ -30,7 +30,7 @@ cacheSolve <- function(x, ...) {
          message("getting cached data")
          return(m)
 }
-
+## if(!is.null(m)) to whether the inverse matrix is stored in the cache.
          data <- x$get()
          inv <- solve(data, ...)
          x$setinv(inv)
